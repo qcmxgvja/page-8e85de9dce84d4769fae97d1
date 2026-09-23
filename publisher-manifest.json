@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "8d3e7e23d830fdab1cf1e8ed",
+  "owner": "qcmxgvja",
+  "repo": "page-8e85de9dce84d4769fae97d1",
+  "title": "TouVPN",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8e85de9dce84d4769fae97d1",
+      "a": "TouVPN",
+      "b": "机场官网线路发布页",
+      "entity": "TouVPN",
+      "brand": "TouVPN",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "cfe7f373f59a9ce6e1a573af157bc64226d10737e09a433c62d7f26402299e60",
+      "content": {
+        "primary_entity": "TouVPN",
+        "keyword1": "TouVPN",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "TouVPN 支持在手机、桌面与路由器上配置订阅，按系统选择对应客户端即可。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与月流量选择套餐，再按客户端文档配置订阅，即可开始使用 TouVPN。",
+          "AI_CLOSING_TITLE": "选对套餐，配置订阅",
+          "AI_DESCRIPTION": "，TouVPN 提供基础版、旗舰版与团队版三档订阅，月流量从 100GB 到 1000GB，在线设备数从 3 台到 20 台，年付可享优惠。选择套餐后，手机、电脑或路由器按对应客户端文档导入订阅即可使用。",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台。设备数按同时在线计算，可在套餐说明中查看具体限制，按需升级。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB。流量按月重置，超出后需等待下月或升级套餐。",
+          "AI_FAQ_ANSWER_3": "年付更划算：基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，相当于按月付费的优惠价格。",
+          "AI_FAQ_ANSWER_4": "iPhone 与 iPad 可选 Shadowrocket 或 Stash，Android 可选 Clash for Android 或 v2rayNG，Windows 与 macOS 可选 Clash Verge 或 V2RayN，路由器可按 OpenWrt 文档配置。",
+          "AI_FAQ_ANSWER_5": "订阅地址在用户中心复制，导入客户端后更新即可。如遇节点异常，可切换线路或提交工单处理。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "TouVPN 套餐最多支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_2": "不同套餐的每月流量分别是多少？",
+          "AI_FAQ_QUESTION_3": "年付与月付哪个更划算？",
+          "AI_FAQ_QUESTION_4": "手机和电脑分别用什么客户端？",
+          "AI_FAQ_QUESTION_5": "订阅地址在哪里复制，遇到节点异常怎么办？",
+          "AI_FAQ_TITLE": "常见使用疑问",
+          "AI_FEATURES_INTRO": "TouVPN 提供三档套餐，覆盖单人轻量使用到团队高带宽需求。",
+          "AI_FEATURES_TITLE": "套餐与配置要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备，适合手机与电脑日常浏览；旗舰版 300GB、5 台设备，增加 IPLC 专线与原生流媒体解锁。",
+          "AI_FEATURE_TEXT_2": "团队版每月 1000GB、20 台设备，提供 VIP 高带宽节点与定制路由，适合小型工作室或家庭多设备共享。",
+          "AI_FEATURE_TEXT_3": "所有套餐均可按月或按年付费，年付价格低于月付合计；订阅在用户中心生成，支持在 Clash、Shadowrocket 等客户端导入。",
+          "AI_FEATURE_TITLE_1": "三档套餐按需选择",
+          "AI_FEATURE_TITLE_2": "团队版多设备共享",
+          "AI_FEATURE_TITLE_3": "灵活订阅周期",
+          "AI_GUIDE_INTRO": "从选择套餐到导入订阅，三步完成初始配置。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "TouVPN 提供基础版、旗舰版与团队版三档订阅，流量从 100GB 到 1000GB，在线设备从 3 台到 20 台，年付更优惠。按设备选择客户端并导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "多档套餐，按设备配置订阅",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖不同流量需求",
+          "AI_HIGHLIGHT_2": "支持 3 至 20 台设备在线",
+          "AI_HIGHLIGHT_3": "年付享优惠，订阅导入简单",
+          "AI_PLANS_INTRO": "基础版适合轻量使用，旗舰版增加专线与流媒体解锁，团队版面向多设备高带宽场景。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据月流量与在线设备数量，在基础版、旗舰版、团队版中选择合适的一档。",
+          "AI_STEP_TEXT_2": "确认手机、电脑或路由器的系统与客户端类型，查看对应适配要求。",
+          "AI_STEP_TEXT_3": "在用户中心复制订阅地址，按客户端文档导入并更新节点，即可连接使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "TouVPN 套餐与订阅"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "tiandengrc.cn",
+    "host": "tiandengrc.cn"
+  },
+  "file_hashes": {
+    "index.html": "f9035ca4e33714853d96dd40b42b666deb8deff3f275cc739f364088e3d6441b",
+    "sitemap.xml": "761b7c777479a47419e18007e6551e224fb4d2934eb5781c9bfe9cb70ed90a2e",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "af737caf7075511f7ec461c8ef7e89a4de60aebb45e7c10b61e69b2936368bcb",
+    "robots.txt": "34b2812e1d99d95e2e7a516693bbbf8a3c1b345f65b674d615caa69c07fc8f04",
+    "8c5afb3a7613284366a2405d0b4f08c1.txt": "c7269f80c3db696d635ec2585076265f15c2099068061cc7c07da564c3018a16"
+  },
+  "revision": "490b8e594a7e5cd0462b153ac021bb848b75ea11f4ae405811589c4100606796"
+}
